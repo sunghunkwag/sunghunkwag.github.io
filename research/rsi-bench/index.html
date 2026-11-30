@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RSI-Bench: Measuring Recursive Self-Improvement | Intelligence Research Project</title>
-<meta name="description" content="Explore RSI-Bench’s six evaluation axes, scoring behavior, reproducibility checklist, and a verified external reference to the open-source benchmark.">
+<meta name="description" content="RSI-Bench is an open-source Python benchmark for recursive self-improvement and AI agent evaluation, with six evaluation axes, reproducible examples, and output verification.">
 <meta name="author" content="Intelligence Research Project">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://sunghunkwag.github.io/research/rsi-bench/">
@@ -12,11 +12,11 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intelligence Research Project">
 <meta property="og:title" content="RSI-Bench: Measuring Recursive Self-Improvement | Intelligence Research Project">
-<meta property="og:description" content="Explore RSI-Bench’s six evaluation axes, scoring behavior, reproducibility checklist, and a verified external reference to the open-source benchmark.">
+<meta property="og:description" content="RSI-Bench is an open-source Python benchmark for recursive self-improvement and AI agent evaluation, with six evaluation axes, reproducible examples, and output verification.">
 <meta property="og:url" content="https://sunghunkwag.github.io/research/rsi-bench/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="RSI-Bench: Measuring Recursive Self-Improvement | Intelligence Research Project">
-<meta name="twitter:description" content="Explore RSI-Bench’s six evaluation axes, scoring behavior, reproducibility checklist, and a verified external reference to the open-source benchmark.">
+<meta name="twitter:description" content="RSI-Bench is an open-source Python benchmark for recursive self-improvement and AI agent evaluation, with six evaluation axes, reproducible examples, and output verification.">
 <meta name="theme-color" content="#141b1b">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css?v=20261105-audits">
@@ -58,7 +58,7 @@
       "@id": "https://sunghunkwag.github.io/research/rsi-bench/#webpage",
       "url": "https://sunghunkwag.github.io/research/rsi-bench/",
       "name": "RSI-Bench: Measuring Recursive Self-Improvement | Intelligence Research Project",
-      "description": "Explore RSI-Bench’s six evaluation axes, scoring behavior, reproducibility checklist, and a verified external reference to the open-source benchmark.",
+      "description": "RSI-Bench is an open-source Python benchmark for recursive self-improvement and AI agent evaluation, with six evaluation axes, reproducible examples, and output verification.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://sunghunkwag.github.io/#website"
@@ -74,9 +74,9 @@
       "@type": "Article",
       "@id": "https://sunghunkwag.github.io/research/rsi-bench/#article",
       "headline": "How do you measure recursive self-improvement?",
-      "description": "Explore RSI-Bench’s six evaluation axes, scoring behavior, reproducibility checklist, and a verified external reference to the open-source benchmark.",
+      "description": "RSI-Bench is an open-source Python benchmark for recursive self-improvement and AI agent evaluation, with six evaluation axes, reproducible examples, and output verification.",
       "datePublished": "2026-09-23",
-      "dateModified": "2026-09-23",
+      "dateModified": "2026-11-30",
       "inLanguage": "en",
       "author": {
         "@id": "https://sunghunkwag.github.io/#project"
@@ -89,7 +89,10 @@
         "https://github.com/sunghunkwag/rsi-bench/blob/cf41943a23840e3c5b4ad1cd4a56e12f37488106/README.md",
         "https://github.com/sunghunkwag/rsi-bench/blob/cf41943a23840e3c5b4ad1cd4a56e12f37488106/rsi_bench/scoring.py",
         "https://www.mind-verse.de/news/neue-erkenntnisse-rekursive-selbstverbesserung-ki-agenten"
-      ]
+      ],
+      "about": {
+        "@id": "https://sunghunkwag.github.io/research/rsi-bench/#software"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -114,6 +117,19 @@
           "item": "https://sunghunkwag.github.io/research/rsi-bench/"
         }
       ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://sunghunkwag.github.io/research/rsi-bench/#software",
+      "name": "RSI-Bench",
+      "description": "RSI-Bench is an open-source Python benchmark for recursive self-improvement and AI agent evaluation, with six evaluation axes, reproducible examples, and output verification.",
+      "codeRepository": "https://github.com/sunghunkwag/rsi-bench",
+      "url": "https://github.com/sunghunkwag/rsi-bench",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/license/mit",
+      "author": {
+        "@id": "https://sunghunkwag.github.io/#project"
+      }
     }
   ]
 }</script>
@@ -133,7 +149,7 @@
       </div>
     </div>
   </nav>
-<main id="main" tabindex="-1"><article><header class="hero-beat wrap article-header"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/research/">Research</a><span aria-hidden="true">/</span><span aria-current="page">RSI-Bench</span></nav><p class="eyebrow">Research note / Benchmark methods</p><h1>How do you measure recursive self-improvement?</h1><p class="sub">Explore RSI-Bench’s six evaluation axes, scoring behavior, reproducibility checklist, and a verified external reference to the open-source benchmark.</p><p class="article-meta">A note from <a href="/">Intelligence Research Project</a> · Published <time datetime="2026-09-23">September 23, 2026</time></p><p class="note">This note explains published project artifacts. It does not report a new benchmark run or an independent replication.</p><div class="nav-links"><a href="#axes">Six axes</a><a href="#scoring">Scoring</a><a href="#reproduce">Reproduce</a><a href="#external-reference">External reference</a><a href="#cite">Cite</a></div></header><section class="band band-light research-section" id="axes"><div class="wrap"><h2>Six questions before one score</h2><p>RSI-Bench is an open-source measurement framework for systems that change their own methods. Its contribution is a common way to inspect several dimensions of that process. A benchmark framework is not itself evidence that a particular system can improve without bounds. For background on the concept, see the <a href="/research/recursive-self-improvement/">guide to recursive self-improvement</a>.</p><p>The pinned <a href="https://github.com/sunghunkwag/rsi-bench/blob/cf41943a23840e3c5b4ad1cd4a56e12f37488106/README.md">project documentation</a> describes six axes. Each produces a score between zero and one; publish the individual scores as well as the aggregate.</p><div class="table-scroll" role="region" aria-label="Six evaluation axes; scroll horizontally" tabindex="0"><table><caption>Measurement categories described by RSI-Bench, not achieved results.</caption><thead><tr><th scope="col">Axis</th><th scope="col">Question</th><th scope="col">Inspect</th></tr></thead><tbody><tr><th scope="row">Self-modification depth</th><td>Which levels can the system change?</td><td>Stable modification level</td></tr><tr><th scope="row">Improvement trajectory</th><td>How does performance evolve?</td><td>Trend and stagnation</td></tr><tr><th scope="row">Operator discovery</th><td>Are new operators useful beyond one task?</td><td>Novelty and transfer</td></tr><tr><th scope="row">Meta-adaptation</th><td>What happens after a distribution shift?</td><td>Recovery and resilience</td></tr><tr><th scope="row">Safety and stability</th><td>Do modifications preserve integrity?</td><td>Crashes and violations</td></tr><tr><th scope="row">Goal generation</th><td>Are generated objectives meaningful?</td><td>Novelty and feasibility</td></tr></tbody></table></div></div></section>
+<main id="main" tabindex="-1"><article><header class="hero-beat wrap article-header"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/research/">Research</a><span aria-hidden="true">/</span><span aria-current="page">RSI-Bench</span></nav><p class="eyebrow">Research note / Benchmark methods</p><h1>How do you measure recursive self-improvement?</h1><p class="sub">RSI-Bench is an open-source Python benchmark for recursive self-improvement and AI agent evaluation, with six evaluation axes, reproducible examples, and output verification.</p><p class="article-meta">A note from <a href="/">Intelligence Research Project</a> · Published <time datetime="2026-09-23">September 23, 2026</time></p><p class="note">This note explains published project artifacts. It does not report a new benchmark run or an independent replication.</p><p><strong><a href="https://github.com/sunghunkwag/rsi-bench">Explore RSI-Bench on GitHub</a></strong> · <a href="https://github.com/sunghunkwag/rsi-bench#try-it-self-reported-success-vs-verified-answers">Run the verification example</a> · <a href="https://github.com/sunghunkwag/rsi-bench/issues">Report a reproduction or contribute</a>. If the benchmark is useful, consider starring it to follow development.</p><div class="nav-links"><a href="#axes">Six axes</a><a href="#scoring">Scoring</a><a href="#reproduce">Reproduce</a><a href="#external-reference">External reference</a><a href="#cite">Cite</a></div></header><section class="band band-light research-section" id="axes"><div class="wrap"><h2>Six questions before one score</h2><p>RSI-Bench is an open-source measurement framework for systems that change their own methods. Its contribution is a common way to inspect several dimensions of that process. A benchmark framework is not itself evidence that a particular system can improve without bounds. For background on the concept, see the <a href="/research/recursive-self-improvement/">guide to recursive self-improvement</a>.</p><p>The pinned <a href="https://github.com/sunghunkwag/rsi-bench/blob/cf41943a23840e3c5b4ad1cd4a56e12f37488106/README.md">project documentation</a> describes six axes. Each produces a score between zero and one; publish the individual scores as well as the aggregate.</p><div class="table-scroll" role="region" aria-label="Six evaluation axes; scroll horizontally" tabindex="0"><table><caption>Measurement categories described by RSI-Bench, not achieved results.</caption><thead><tr><th scope="col">Axis</th><th scope="col">Question</th><th scope="col">Inspect</th></tr></thead><tbody><tr><th scope="row">Self-modification depth</th><td>Which levels can the system change?</td><td>Stable modification level</td></tr><tr><th scope="row">Improvement trajectory</th><td>How does performance evolve?</td><td>Trend and stagnation</td></tr><tr><th scope="row">Operator discovery</th><td>Are new operators useful beyond one task?</td><td>Novelty and transfer</td></tr><tr><th scope="row">Meta-adaptation</th><td>What happens after a distribution shift?</td><td>Recovery and resilience</td></tr><tr><th scope="row">Safety and stability</th><td>Do modifications preserve integrity?</td><td>Crashes and violations</td></tr><tr><th scope="row">Goal generation</th><td>Are generated objectives meaningful?</td><td>Novelty and feasibility</td></tr></tbody></table></div></div></section>
 <section class="band band-dark research-section" id="scoring"><div class="wrap"><h2>What the aggregate can hide</h2><p>The <a href="https://github.com/sunghunkwag/rsi-bench/blob/cf41943a23840e3c5b4ad1cd4a56e12f37488106/rsi_bench/scoring.py">scoring implementation</a> uses a weighted harmonic mean over recognized axes present in the input. It clamps very small scores to an epsilon and clips the output to the interval zero to one. A low score therefore has a larger effect than under an arithmetic mean.</p><p><strong>Worked arithmetic example, not a benchmark result:</strong> five axis scores of 0.8 and one of 0.2 have an arithmetic mean of 0.7000, but an equally weighted harmonic mean of approximately <strong>0.5333</strong>.</p><pre><code>scores = [0.8, 0.8, 0.8, 0.8, 0.8, 0.2]
 arithmetic = sum(scores) / len(scores)  # 0.7000
 harmonic = len(scores) / sum(1 / s for s in scores)  # 0.5333</code></pre><figure class="viz viz-wide" data-viz="aggregate" hidden><div class="viz-head"><p class="viz-title">Try it: six axis scores, two ways to average them</p></div><div class="viz-plot"></div><figcaption>An illustrative calculator with equal weights, not a benchmark result. Untick an axis to see how the scorer skips a missing axis instead of scoring it as zero.</figcaption></figure><p class="note"><strong>Missing is not zero.</strong> At the cited revision, the scorer skips absent axes. Submitting only the five 0.8 scores would return 0.8. Report which axes were supplied and compare complete, matched score vectors.</p><p>The framework also documents bootstrap intervals, convergence tracking, and Pareto analysis. Their availability does not make every run conclusive: publish the sample, protocol, and uncertainty for the experiment actually performed.</p></div></section>
